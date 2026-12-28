@@ -1,0 +1,26 @@
+:root {color-scheme:light dark; --ink:#1b2021;--soft:#536064;--paper:#fafaf7;--line:#d7ddda;--link:#1d586e;--accent:#a24c24}
+@media(prefers-color-scheme:dark){:root{--ink:#f2f4f3;--soft:#bbc6ca;--paper:#151819;--line:#3b4144;--link:#94c9e2;--accent:#edaa82}}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 clamp(20px,5vw,80px);max-width:1160px;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere}
+:lang(zh) p{line-height:1.9}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+a:hover{text-decoration-thickness:2px}
+header,footer,nav,.mark{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{padding:25px 0;border-bottom:1px solid var(--line)}
+.mark{font-size:21px;font-weight:710;color:inherit;text-decoration:none;letter-spacing:-.02em;gap:10px}
+.mark img{border-radius:24%;border:1px solid var(--line)}
+nav{font-size:15px;gap:18px}
+nav a{color:var(--soft);padding:.5rem 0;text-decoration:none}
+nav a[aria-current],nav a:hover{text-decoration:underline;color:var(--ink)}
+main{max-width:735px;margin:clamp(40px,7vw,86px) auto 65px}
+h1,h2{line-height:1.25;letter-spacing:-.027em;text-wrap:balance}
+h1{margin:.22em 0;font-size:clamp(36px,6.6vw,66px)}
+h2{font-size:clamp(21px,3vw,26px);margin:0 0 .7em}
+p{margin:.6em 0 1em}
+article{border-top:1px solid var(--line);padding:1.75em 0 .85em;scroll-margin-top:20px}
+.overline{font-size:14px;font-weight:650;letter-spacing:.065em;text-transform:uppercase;color:var(--accent)}
+.summary{font-size:clamp(19px,2.75vw,23px);line-height:1.52;margin:1.05em 0 1.4em}
+.meta,footer{font-size:15px;color:var(--soft)}
+footer{border-bottom:none;border-top:1px solid var(--line);padding:1.7em 0 3em}
+@media(max-width:540px){header{gap:11px;padding:16px 0 10px}nav{gap:16px}body{font-size:16px}.mark img{width:32px;height:32px}article{padding:1.5em 0 .75em}}
